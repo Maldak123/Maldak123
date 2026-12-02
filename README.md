@@ -4,15 +4,20 @@ I'm **Miguel**, welcome to my page!
 
 * 📖 I'm currently studying Software Engineering at FIAP!
 * 💻 I have some experience in Front-End Development
-* 🛠 I am currently studying AI! (specifically RAG at the moment)
+* 🛠 I am currently studying Machine Learning
 
-## Languages and Frameworks 💻
+## Languages 💻
 
-[![My Skills](https://skillicons.dev/icons?i=html,css,tailwind,bootstrap,js,ts,react,astro,python,fastapi)](https://skillicons.dev)
+[![My Programming Languages](https://skillicons.dev/icons?i=html,css,js,ts,python)](https://skillicons.dev)
+
+## Frameworks and Libraries 💾
+
+[![My Libs a#d Frameworks](https://skillicons.dev/icons?i=tailwind,bootstrap,react,astro,fastapi,express)](https://skillicons.dev)
+
 
 ## Tools 🛠️
 
-[![My Tools](https://skillicons.dev/icons?i=postman,git,figma,redis)](https://skillicons.dev)
+[![My Tools](https://skillicons.dev/icons?i=postman,git,redis,mysql,figma)](https://skillicons.dev)
 
 ## My Stats 📈
 
